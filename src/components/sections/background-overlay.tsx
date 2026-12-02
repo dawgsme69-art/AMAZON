@@ -24,7 +24,7 @@ const AnimatedBackground = () => {
             className="absolute top-20 left-10 w-17 h-17 object-contain animate-float-gentle delay-1000"
           />
           <Image
-            src="https://i.imgur.com/o6biRkK.png"
+            src="https://i.imgur.com/vlvRn5y.png"
             alt=""
             width={160}
             height={160}
